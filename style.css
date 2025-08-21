@@ -1,0 +1,59 @@
+		*{
+ margin : 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+body {
+    margin: 20px;
+    font-family: monospace;
+    background-color: lemonchiffon;
+    color: darkgreen ;
+    font-size: 11pt; /*폰트 사이즈 11t처럼 지정도 가능*/
+    word-break: keep-all;
+
+}
+
+h1 {  /*이렇게 개별의 이름을 부르고, 명령 가능*/
+	font-size: 10px;
+	font-weight: ;
+	text-align: right;
+
+}
+
+ul {
+	list-style: none; /* 기본 동그라미 불릿 제거 */
+	margin-left: 20px;
+}
+
+li {
+
+
+}
+
+li::before {
+	color: darkgrey;
+	content: "■";
+}
+
+a {
+	color: darkgrey;
+	text-decoration: none;
+	margin-right: 6px; /* 글자랑 간격 */
+}
+
+
+img {
+	height: 100px;
+	border: 4px double darkgrey;
+	border-radius: 20px;
+    padding: 10px;
+}
+
+
+}
+
+
+@media screen and (max-width: 704px) {
+
+}
